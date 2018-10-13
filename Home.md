@@ -5,4 +5,4 @@ MediTrack is a software that will run on android phones and allow users to take 
 [Link to Test Page](https://github.com/CMPUT301F18T10/MediTrack/wiki/Test-Page)
 
 
-[USE CASES](https://www.google.com)
+[USE CASES](https://github.com/CMPUT301F18T10/MediTrack/wiki/USE-CASES)
