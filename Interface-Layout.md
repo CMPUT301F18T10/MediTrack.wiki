@@ -1,5 +1,5 @@
 # This is the first Activity when the Software is launched.# 
-![l793e6](![](https://prnt.sc/l793e6))
+![l793e6](![](https://prnt.sc/l793e6))  
 A. The account logins use emails. Each account can be both a caretaker or a patient  
 B. This is a typical password input with obscured text  
 C. If no account exists, an account with the entered email and password will be created. After login, if the user is a caretaker, they will be taken to a list of their patients. If the user is a patient, they will be taken to a list of their problems.  
