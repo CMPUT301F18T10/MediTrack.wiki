@@ -66,9 +66,9 @@ H. Textview that displays the filename of the currently selected image.
 I. This button takes the patient to a maps activity where they may select a geo location.  
 
 # This is the body cutout activity for selecting a body location for records.  
-![body](https://user-images.githubusercontent.com/35233051/47260826-afca3580-d47f-11e8-963f-9af1ad976238.png)  
-A. An imageview of the body cutout, loaded from whatever is provided in the user's account profile.  
-B. Clicking on the screen will draw a red dot and save it's x,y coordinates. Up to two dots.  
+![body](https://user-images.githubusercontent.com/35233051/47260875-e94f7080-d480-11e8-9866-13feba0d7390.png)   
+A. An imageview of the body cutout, loaded from whatever is provided in the user's account profile. Clicking on image will draw a red dot and save it's x,y coordinates. Up to two dots.  
+B. A text to label what parts of the body are marked. Used for sorting and searching.  
 C. This button saves the information and exits the activity.  
 
 # This is the maps activity for selecting geolocations for records.  
