@@ -75,3 +75,12 @@ C. This button saves the information and exits the activity.
 ![map1](https://user-images.githubusercontent.com/35233051/47260825-ae990880-d47f-11e8-9fba-851a50ae9c71.png)  
 A. Maps widget from google. The user will be able to specify a location on this map, and google api will be used to save the location and name of the location.  
 B. Saves the location of the map and exits the activity, returning to previous.  
+
+
+# This is the search activity.  
+![search](https://user-images.githubusercontent.com/35233051/47261073-db9bea00-d484-11e8-9a7a-9738d964d50f.png)  
+A. Text input where the user may enter a search keyword.  
+B. A group of radio buttons which specifies which category the searched keyword belongs in. Optional.  
+C. A listview of found problems containing the keyword specified. Clicking on an item takes the user to that problem page.  
+D. A button that commences the search function.  
+E. A listview of found records containing the keyword specified. Clicking on an item takes the user to that record page. 
