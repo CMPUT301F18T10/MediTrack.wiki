@@ -41,7 +41,7 @@ A. The title of the problem. It can be edited by the patient but not the caretak
 B. The comment for the problem. It can be edited by the patient but not the caretaker.  
 C. The listview contains records for the problem in each item, with subitem being the timestamp. Clicking on a patient record in the listview opens the view records activity with the details of that record. Clicking and holding on a caretaker comment in the listview deletes it.  
 D. The delete button removes this problem's data, including records, and removes it from the problems list. This button is hidden for caretakers.  
-E. When the patient clicks the floating add button, it creates a new record and takes the user to a new view record activity to view and edit the record. When a caretaker presses this button, they are prompted to enter a comment.  
+E. When the patient clicks the floating add button, it takes the user to a new view record activity to edit the record. When a caretaker presses this button, they are prompted to enter a comment.  
 
 # This is the view record activity for patients and caretakers.  
 ![viewrecord](https://user-images.githubusercontent.com/35233051/47252907-3e4fa000-d409-11e8-8d20-fe906c0d69e3.png)  
@@ -52,3 +52,15 @@ D. An imageview for pictures added to the record. Clicking on the imageview loop
 E. A button that takes the user to the body location map activity.  
 F. A button that takes the user to the maps activity.  
 G. A floating button that deletes the record.  
+
+# This is the create record main activity for patients.  
+![createrecord1](https://user-images.githubusercontent.com/35233051/47260541-e487be00-d47a-11e8-8aae-d82fafeba1c3.png)  
+A. The title of the record which the patient can input.  
+B. The overall record comment which the patient can input.  
+C. A button that opens the file browser where the patient can choose pictures the add to the record.  
+D. A comment specific for the picture that the patient may input.  
+E. A button that saves the photo and attached comment, adding it to the record. After which, the patient may browse a new image and set a different comment to add.  
+F. This button takes the patient to the body map activity where they may add a body location to the record.  
+G. This button saves all the information of the record and creates it. After the record is created, it may not be edited.  
+H. Textview that displays the filename of the currently selected image.  
+I. This button takes the patient to a maps activity where they may select a geo location.  
