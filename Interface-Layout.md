@@ -7,7 +7,7 @@ D. This button pulls the above sign in info and creates a new account with the e
 
 # This is the edit profile activity.  
 The user is sent here when they press the edit profile button or register for an account  
-![patientproblemslistpage](https://user-images.githubusercontent.com/35233051/47252689-127eeb00-d406-11e8-8045-7122d0b959ea.png)  
+![profileactivity](https://user-images.githubusercontent.com/35233051/47252695-262a5180-d406-11e8-8989-fd5d1eff48cd.png)    
 A. Plaintext of patient's username that the patient may edit, only viewable for caretaker  
 B. Plaintext of patient's real name that the patient may edit, only viewable for caretaker  
 C. Plaintext of patient's email that the patient may edit, only viewable for caretaker  
