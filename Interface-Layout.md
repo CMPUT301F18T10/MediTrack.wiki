@@ -25,8 +25,7 @@ B. The listview contains all the caretaker's current patients, displaying their 
 
 
 # This is the list of problems for patients and caretakers.#
-![problst](https://user-images.githubusercontent.com/35233051/47251990-0c830d00-d3fa-11e8-98e5-b7a2b000533f.png)
-
+![problst](https://user-images.githubusercontent.com/35233051/47252654-8a98e100-d405-11e8-96ac-3ecb30a04ac2.png)
 A. The title is the patient's real name.  
 B. A listview which contains all the patient's current problems. Clicking on an item in the list view will take the user to a problem activity containing the listed problem.  
 C. A delete button that is only visible for caretakers. Deletes this patient from his patient list and returns to previous activity.  
