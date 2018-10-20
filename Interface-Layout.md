@@ -13,21 +13,21 @@ B. Plaintext of patient's real name that the patient may edit, only viewable for
 C. Plaintext of patient's email that the patient may edit, only viewable for caretaker  
 D. Plaintext of patient's phone number that the patient may edit, only viewable for caretaker  
 E. Button to add a caretaker, opens a dialogue box to input a caretaker name. Only visible for patient.  
-F. Listview that shows current caretakers. Clicking on a caretaker removes it.  
+F. Listview that shows current caretakers displays their titles and names. Clicking on a caretaker removes it.  
 G. Button to add a body cutout image, allows user to search through pictures saved on his phone and upload them to the app. Only visible for patient.    
-H. Listview of current body cutout images, shows the name of the file uploaded. Clicking on a filename removes it.  
+H. Listview of current body cutout images, shows the filename of the file uploaded. Clicking on a filename removes it.  
 I. Button to save the profile, will fail if any of the inputs are empty of invalid  
 
 # This is the patients list activity for Caretakers.#
 ![screenshot_1](https://user-images.githubusercontent.com/35233051/47252724-730e2800-d406-11e8-9394-67a03c7eb68d.png)    
 A. The title is the name of the current logged in caretaker  
-B. The listview contains all the caretaker's current patients, displaying their names. Clicking on an item in the listview takes the user to the patient's list of problems  
+B. The listview contains all the caretaker's current patients, displaying their names. Clicking on an patient name in the listview takes the user to the patient's list of problems  
 
 
 # This is the list of problems for patients and caretakers.#
-![problst](https://user-images.githubusercontent.com/35233051/47252654-8a98e100-d405-11e8-96ac-3ecb30a04ac2.png)  
+![problst](https://user-images.githubusercontent.com/35233051/47252750-bec0d180-d406-11e8-973a-b24ede9f129a.png)   
 A. The title is the patient's real name.  
-B. A listview which contains all the patient's current problems. Clicking on an item in the list view will take the user to a problem activity containing the listed problem.  
+B. A listview which contains all the patient's current problems, using their problem title. Clicking on a problem in the list view will take the user to a problem activity containing the listed problem.  
 C. A delete button that is only visible for caretakers. Deletes this patient from his patient list and returns to previous activity.  
 D. The profile button that takes the user to this patient's profile/contact information.  
 E. The search button that takes the user to the search activity.  
