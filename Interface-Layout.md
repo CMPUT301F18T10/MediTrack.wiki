@@ -31,13 +31,13 @@ B. A listview which contains all the patient's current problems, using their pro
 C. A delete button that is only visible for caretakers. Deletes this patient from his patient list and returns to previous activity.  
 D. The profile button that takes the user to this patient's profile/contact information.  
 E. The search button that takes the user to the search activity.  
-F. The add problem button that is only visible for patients. Creates a new problem and takes the user to a new activity to view and edit that problem.  
+F. The add problem button that is only visible for patients. Creates a new problem and takes the user to a new view problem activity to view and edit that problem.  
 
 
-# This is the problem for patients and caretakers. #
-![mt4a](https://user-images.githubusercontent.com/35233051/47112175-ccae0100-d212-11e8-9104-65d370eb35de.png)  
+# This is the view problem activity for patients and caretakers. #
+![viewprb](https://user-images.githubusercontent.com/35233051/47252788-63431380-d407-11e8-87b9-4fe29601f9a8.png)  
 A. The title of the problem. It can be edited by the patient but not the caretaker.  
 B. The comment for the problem. It can be edited by the patient but not the caretaker.  
-C. The listview contains records for the problem, with additional information of timestamp and record comment.  
-D. The floating add button takes the patient user to an empty record which is added to the list. This button is hidden for caretakers
+C. The listview contains records for the problem in each item, with subitem being the timestamp. Clicking on a patient record in the listview opens the view records activity with the details of that record. Clicking and holding on a caretaker comment in the listview deletes it.
+D. When the patient clicks the floating add button, it creates a new record and takes the user to a new view record activity to view and edit the record. When a caretaker presses this button, they are prompted to enter a comment.
 E. The floating add button removes this problem's data, including records, and removes it from the problems list. This button is hidden for caretakers.
