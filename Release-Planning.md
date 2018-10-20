@@ -1,4 +1,5 @@
-# Milestone 1 - UML and Design - Nov 2nd  
+# Milestone 1 - UML and Design - 
+Release Date: Nov 2nd, 2018.
 1. Addressing Feedback:  
 Address any TA feedback on the previous project part.  
   
@@ -9,20 +10,24 @@ Document your initial object-oriented analysis and design using a UML class diag
 Write runnable unit tests for your model classes. Code is required, and signatures of methods in the model classes must be present, but the full implementation of the model classes need not be complete.
   
   
-# Milestone 2 - Activity Bases - Nov 11th
+# Milestone 2 - Activity Bases -
+Release Date: Nov 11th, 2018.
 ### Deliverables:  
-1. Interface of all Activities
+1. Design 
+Interface of all Activities
 2. Login and Online Database
 3. All use cases up until adding a Record. e.g able to add problems  
   
-# Milestonr 3 - Adding Record Activities - Nov 20th  
+# Milestonr 3 - Adding Record Activities - 
+Release Date: Nov 20th, 2018. 
 ### Deliverables:  
 1. Process of adding records
 2. Photos
 3. Body cutout
 4. Search
 
-# Milestone 4 - Rest of Program - Dec 3rd
+# Milestone 4 - Rest of Program -
+Release Date: Dec 3rd, 2018.
 ### Deliverables:  
 1. Geolocation for Records and search
 2. Map View for geolocation
