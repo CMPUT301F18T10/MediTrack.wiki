@@ -2,12 +2,12 @@
 ![loginpage](https://user-images.githubusercontent.com/35233051/47251841-1c4d2200-d3f7-11e8-950c-69fa46dec683.png)   
 A. Email input plaintext. The account logins use emails. Each account can be both a caretaker or a patient.  
 B. Password input plaintext. The user may have a password for his account, it is a typical password box with masked characters.  
-C. This button attempts to sign in using the info specified above. If successful, it will take the user to either his patients list or his problem list depending on whether they are logged in as a patient or caretaker.
+C. This button attempts to sign in using the info specified above. If successful, it will take the user to either his patients list or his problem list depending on whether they are logged in as a patient or caretaker.  
 D. This button pulls the above sign in info and creates a new account with the email and password. It then brings the user to the profile page activity where they are required to fill in remaining details before completing registration. 
 
 # This is the edit profile activity.  
 The user is sent here when they press the edit profile button or register for an account  
-![profact](https://user-images.githubusercontent.com/35233051/47251783-ec514f00-d3f5-11e8-8940-15584d3c8860.png)
+![profact](https://user-images.githubusercontent.com/35233051/47251783-ec514f00-d3f5-11e8-8940-15584d3c8860.png)  
 A. Plaintext of patient's username that the patient may edit, only viewable for caretaker  
 B. Plaintext of patient's real name that the patient may edit, only viewable for caretaker  
 C. Plaintext of patient's email that the patient may edit, only viewable for caretaker  
