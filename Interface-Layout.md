@@ -1,4 +1,5 @@
-# This is the first Activity when the Software is launched.# 
+# This is the login activity.  
+The user is sent here by default on launch  
 ![loginpage](https://user-images.githubusercontent.com/35233051/47251841-1c4d2200-d3f7-11e8-950c-69fa46dec683.png)   
 A. Email input plaintext. The account logins use emails. Each account can be both a caretaker or a patient.  
 B. Password input plaintext. The user may have a password for his account, it is a typical password box with masked characters.  
@@ -18,13 +19,13 @@ G. Button to add a body cutout image, allows user to search through pictures sav
 H. Listview of current body cutout images, shows the filename of the file uploaded. Clicking on a filename removes it.  
 I. Button to save the profile, will fail if any of the inputs are empty of invalid  
 
-# This is the patients list activity for Caretakers.#
+# This is the patients list activity for Caretakers.  
 ![screenshot_1](https://user-images.githubusercontent.com/35233051/47252724-730e2800-d406-11e8-9394-67a03c7eb68d.png)    
 A. The title is the name of the current logged in caretaker  
 B. The listview contains all the caretaker's current patients, displaying their names. Clicking on an patient name in the listview takes the user to the patient's list of problems  
 
 
-# This is the list of problems for patients and caretakers.#
+# This is the list of problems activity for patients and caretakers.  
 ![problst](https://user-images.githubusercontent.com/35233051/47252750-bec0d180-d406-11e8-973a-b24ede9f129a.png)   
 A. The title is the patient's real name.  
 B. A listview which contains all the patient's current problems, using their problem title. Clicking on a problem in the list view will take the user to a problem activity containing the listed problem.  
@@ -34,10 +35,20 @@ E. The search button that takes the user to the search activity.
 F. The add problem button that is only visible for patients. Creates a new problem and takes the user to a new view problem activity to view and edit that problem.  
 
 
-# This is the view problem activity for patients and caretakers. #
+# This is the view problem activity for patients and caretakers.  
 ![viewprb](https://user-images.githubusercontent.com/35233051/47252788-63431380-d407-11e8-87b9-4fe29601f9a8.png)  
 A. The title of the problem. It can be edited by the patient but not the caretaker.  
 B. The comment for the problem. It can be edited by the patient but not the caretaker.  
 C. The listview contains records for the problem in each item, with subitem being the timestamp. Clicking on a patient record in the listview opens the view records activity with the details of that record. Clicking and holding on a caretaker comment in the listview deletes it.  
 D. The delete button removes this problem's data, including records, and removes it from the problems list. This button is hidden for caretakers.  
 E. When the patient clicks the floating add button, it creates a new record and takes the user to a new view record activity to view and edit the record. When a caretaker presses this button, they are prompted to enter a comment.  
+
+# This is the view record activity for patients and caretakers.  
+![viewrecord](https://user-images.githubusercontent.com/35233051/47252907-3e4fa000-d409-11e8-8d20-fe906c0d69e3.png)  
+A. The title of the record. It can not be edited.  
+B. The patient's comment for the record. It can not be edited.  
+C. The timestamp for when the record was created. It can not be edited.  
+D. An imageview for pictures added to the record. Clicking on the imageview loops the slideshow to the next image.  
+E. A button that takes the user to the body location map activity.  
+F. A button that takes the user to the maps activity.  
+G. A floating button that deletes the record.  
