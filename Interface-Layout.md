@@ -12,9 +12,9 @@ A. Plaintext of patient's username that the patient may edit, only viewable for 
 B. Plaintext of patient's real name that the patient may edit, only viewable for caretaker  
 C. Plaintext of patient's email that the patient may edit, only viewable for caretaker  
 D. Plaintext of patient's phone number that the patient may edit, only viewable for caretaker  
-E. Button to add a caretaker, opens a dialogue box to input a caretaker name  
+E. Button to add a caretaker, opens a dialogue box to input a caretaker name. Only visible for patient.  
 F. Listview that shows current caretakers. Clicking on a caretaker removes it.  
-G. Button to add a body cutout image, allows user to search through pictures saved on his phone and upload them to the app  
+G. Button to add a body cutout image, allows user to search through pictures saved on his phone and upload them to the app. Only visible for patient.    
 H. Listview of current body cutout images, shows the name of the file uploaded. Clicking on a filename removes it.  
 I. Button to save the profile, will fail if any of the inputs are empty of invalid  
 
