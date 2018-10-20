@@ -19,10 +19,10 @@ H. Listview of current body cutout images, shows the name of the file uploaded. 
 I. Button to save the profile, will fail if any of the inputs are empty of invalid  
 
 # This is the patients list activity for Caretakers.#
-![mt2a](https://user-images.githubusercontent.com/35233051/47111852-ea2e9b00-d211-11e8-9cc6-4fe54e955364.png)  
+
+![patlist](https://user-images.githubusercontent.com/35233051/47252514-7a800200-d403-11e8-82c0-58b15d52e316.png)  
 A. The title is the name of the current logged in caretaker  
-B. The listview contains all the caretaker's current patients. Clicking on an item in the listview takes the user to the patient's list of problems  
-C. The floating add button takes the user to a listview of all patients on our server, of which the user may select one to add to the list  
+B. The listview contains all the caretaker's current patients, displaying their names. Clicking on an item in the listview takes the user to the patient's list of problems  
 
 
 # This is the list of problems for patients and caretakers.#
