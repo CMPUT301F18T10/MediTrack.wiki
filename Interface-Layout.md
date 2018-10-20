@@ -7,7 +7,7 @@ D. This button pulls the above sign in info and creates a new account with the e
 
 # This is the edit profile activity.  
 The user is sent here when they press the edit profile button or register for an account  
-![profact](https://user-images.githubusercontent.com/35233051/47251783-ec514f00-d3f5-11e8-8940-15584d3c8860.png)  
+![patientproblemslistpage](https://user-images.githubusercontent.com/35233051/47252689-127eeb00-d406-11e8-8045-7122d0b959ea.png)  
 A. Plaintext of patient's username that the patient may edit, only viewable for caretaker  
 B. Plaintext of patient's real name that the patient may edit, only viewable for caretaker  
 C. Plaintext of patient's email that the patient may edit, only viewable for caretaker  
@@ -25,7 +25,7 @@ B. The listview contains all the caretaker's current patients, displaying their 
 
 
 # This is the list of problems for patients and caretakers.#
-![problst](https://user-images.githubusercontent.com/35233051/47252654-8a98e100-d405-11e8-96ac-3ecb30a04ac2.png)
+![problst](https://user-images.githubusercontent.com/35233051/47252654-8a98e100-d405-11e8-96ac-3ecb30a04ac2.png)  
 A. The title is the patient's real name.  
 B. A listview which contains all the patient's current problems. Clicking on an item in the list view will take the user to a problem activity containing the listed problem.  
 C. A delete button that is only visible for caretakers. Deletes this patient from his patient list and returns to previous activity.  
