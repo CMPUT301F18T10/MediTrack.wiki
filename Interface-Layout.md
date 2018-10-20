@@ -64,3 +64,14 @@ F. This button takes the patient to the body map activity where they may add a b
 G. This button saves all the information of the record and creates it. After the record is created, it may not be edited.  
 H. Textview that displays the filename of the currently selected image.  
 I. This button takes the patient to a maps activity where they may select a geo location.  
+
+# This is the body cutout activity for selecting a body location for records.  
+![body](https://user-images.githubusercontent.com/35233051/47260826-afca3580-d47f-11e8-963f-9af1ad976238.png)  
+A. An imageview of the body cutout, loaded from whatever is provided in the user's account profile.  
+B. Clicking on the screen will draw a red dot and save it's x,y coordinates. Up to two dots.  
+C. This button saves the information and exits the activity.  
+
+# This is the maps activity for selecting geolocations for records.  
+![map1](https://user-images.githubusercontent.com/35233051/47260825-ae990880-d47f-11e8-9fba-851a50ae9c71.png)  
+A. Maps widget from google. The user will be able to specify a location on this map, and google api will be used to save the location and name of the location.  
+B. Saves the location of the map and exits the activity, returning to previous.  
