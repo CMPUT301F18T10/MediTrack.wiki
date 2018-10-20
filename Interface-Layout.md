@@ -5,6 +5,13 @@ B. This is a typical password input with obscured text
 C. If no account exists, an account with the entered email and password will be created. After login, if the user is a caretaker, they will be taken to a list of their patients. If the user is a patient, they will be taken to a list of their problems.  
 D. If this radiobutton is checked, the user will login as a caretaker. If not, the user will log in as a patient by default  
 
+# This is the edit profile activity.  
+The user is sent here when they press the edit profile button or register for an account  
+![profact](https://user-images.githubusercontent.com/35233051/47251783-ec514f00-d3f5-11e8-8940-15584d3c8860.png)
+A.  
+B.  
+C.  
+D.  
 
 # This is the patients list activity for Caretakers.#
 ![mt2a](https://user-images.githubusercontent.com/35233051/47111852-ea2e9b00-d211-11e8-9cc6-4fe54e955364.png)  
