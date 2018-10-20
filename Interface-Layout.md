@@ -8,10 +8,15 @@ D. If this radiobutton is checked, the user will login as a caretaker. If not, t
 # This is the edit profile activity.  
 The user is sent here when they press the edit profile button or register for an account  
 ![profact](https://user-images.githubusercontent.com/35233051/47251783-ec514f00-d3f5-11e8-8940-15584d3c8860.png)
-A.  
-B.  
-C.  
-D.  
+A. Plaintext of patient's username that the patient may edit, only viewable for caretaker  
+B. Plaintext of patient's real name that the patient may edit, only viewable for caretaker  
+C. Plaintext of patient's email that the patient may edit, only viewable for caretaker  
+D. Plaintext of patient's phone number that the patient may edit, only viewable for caretaker  
+E. Button to add a caretaker, opens a dialogue box to input a caretaker name  
+F. Listview that shows current caretakers  
+G. Button to add a body cutout image, allows user to search through pictures saved on his phone and upload them to the app  
+H. Listview of current body cutout images, shows the name of the file uploaded
+I. Button to save the profile, will fail if any of the inputs are empty of invalid
 
 # This is the patients list activity for Caretakers.#
 ![mt2a](https://user-images.githubusercontent.com/35233051/47111852-ea2e9b00-d211-11e8-9cc6-4fe54e955364.png)  
