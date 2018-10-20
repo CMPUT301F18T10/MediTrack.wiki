@@ -1,9 +1,9 @@
 # This is the first Activity when the Software is launched.# 
-![mt1a](https://user-images.githubusercontent.com/35233051/47111851-ea2e9b00-d211-11e8-8e4f-2c8a00ea74d4.png)  
-A. The account logins use emails. Each account can be both a caretaker or a patient  
-B. This is a typical password input with obscured text  
-C. If no account exists, an account with the entered email and password will be created. After login, if the user is a caretaker, they will be taken to a list of their patients. If the user is a patient, they will be taken to a list of their problems.  
-D. If this radiobutton is checked, the user will login as a caretaker. If not, the user will log in as a patient by default  
+![loginpage](https://user-images.githubusercontent.com/35233051/47251841-1c4d2200-d3f7-11e8-950c-69fa46dec683.png)   
+A. Email input plaintext. The account logins use emails. Each account can be both a caretaker or a patient.  
+B. Password input plaintext. The user may have a password for his account, it is a typical password box with masked characters.  
+C. This button attempts to sign in using the info specified above. If successful, it will take the user to either his patients list or his problem list depending on whether they are logged in as a patient or caretaker.
+D. This button pulls the above sign in info and creates a new account with the email and password. It then brings the user to the profile page activity where they are required to fill in remaining details before completing registration. 
 
 # This is the edit profile activity.  
 The user is sent here when they press the edit profile button or register for an account  
