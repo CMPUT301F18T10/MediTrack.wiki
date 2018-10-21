@@ -18,15 +18,15 @@ Basic Flow:
 3. User enters the username
 4. MediTrack adds the new patient and informs the user of success
 
-Exceptions:
-3. No such username exists in the database
-3.1 MediTrack informs the user that no such patient exists
-3.2 Returns to step 1
+Exceptions:  
+3. No such username exists in the database  
+3.1 MediTrack informs the user that no such patient exists  
+3.2 Returns to step 1 
 
-Exceptions:
-3. The patient username already exists in the caregivers assigned patients list
-3.1 MediTrack informs the user that the patient already exists
-3.2 Returns to step 1
+Exceptions:  
+3. The patient username already exists in the caregivers assigned patients list  
+3.1 MediTrack informs the user that the patient already exists  
+3.2 Returns to step 1 
 
 Related Artifacts:
 US 07.01.01
