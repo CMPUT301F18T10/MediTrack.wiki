@@ -11,6 +11,13 @@ Precondition: The selected problem exists
 Postcondition: The selected problem deleted
 
 Basic Flow:
-1. 
+1. User logs in
+2. User chooses a problem to see its details
+3. Meditrack shows the details of that problem
+4. User opts to delete the problem
+5. Meditrack deletes the problem
 
-Related Artifacts: US 01.03.01
+Include:
+UseCase_LogIn
+
+Related Artifacts: US 01.04.01
