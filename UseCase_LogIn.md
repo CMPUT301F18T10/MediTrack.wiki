@@ -1,5 +1,7 @@
 Use Case Name: Log in
 
+Use Case ID: 08.01  
+
 Participating Actors： Patient/Caregiver, MediTrack
 
 Goal: Log into the application
