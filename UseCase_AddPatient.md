@@ -28,5 +28,8 @@ Exceptions:
 3.1 MediTrack informs the user that the patient already exists  
 3.2 Returns to step 1 
 
+Includes:
+[UC 01.01](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_LogIn)
+
 Related Artifacts:
 US 07.01.01
