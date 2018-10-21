@@ -25,7 +25,6 @@ User attachs more than 10 photographs
 The attached photograph exceeds 65536 bytes in size.
 
 Related Artifacts:
-
 US 09.01.01
 US 09.01.02
 US 09.02.01
