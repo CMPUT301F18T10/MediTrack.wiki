@@ -4,7 +4,7 @@ Participating Actors： User (patient/care provider),Sys admin, MediTrack
 
 Goal: attach photographs as further viewable details to a record of patient
 
-Trigger: User clicks ‘Attach’ button
+Trigger: User clicks ‘Browse’ button
 
 Precondition: User had tooken a picture for a record
 Postcondition: The uploaded photograph had been attached to a record of the User.
