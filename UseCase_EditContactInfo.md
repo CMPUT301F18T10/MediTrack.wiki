@@ -1,12 +1,10 @@
 Use Case Name: EditContactInfo
 
-Participating Actors： Patient, MediTrack
+Participating Actors：Patient, MediTrack
 
 Goal: Edit the contact information (email address, phone number)
 
-Trigger: User clicks the ‘Edit’ button in the 
-
-profile page
+Trigger: User clicks the ‘Edit’ button in the profile page
 
 Precondition: User signed in successfully 
 
@@ -21,9 +19,9 @@ Basic Flow:
 6. MediTrack updates the contact information 
 
 Exceptions:   
-5 Not all required fields are filled 
-  5.1 MediTrack displays an error
-  5.2 System returns to step 3
+5. Not all required fields are filled   
+  5.1 MediTrack displays an error  
+  5.2 System returns to step 3  
 
 Related Artifacts: 
 US 03.02.01
