@@ -1,0 +1,16 @@
+Use Case Name: DeleteProblem
+
+Participating Actors： Patient, MediTrack
+
+Goal: Delete an existing problem
+
+Trigger: User click the delete button for the problem
+
+Precondition: The selected problem exists
+
+Postcondition: The selected problem deleted
+
+Basic Flow:
+1. 
+
+Related Artifacts: US 01.03.01
