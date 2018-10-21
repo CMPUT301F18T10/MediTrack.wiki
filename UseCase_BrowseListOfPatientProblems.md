@@ -18,6 +18,7 @@ Basic Flow:
 3. The user selects the desired patient by selecting the list element
 4. MediTrack displays the problems list screen 
 5. If user chooses to view the records in the problem they can select the problem  
+
    5.1. MediTrack displays the record screen for that problem
 
 Includes:   
