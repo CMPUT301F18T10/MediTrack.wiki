@@ -1,6 +1,6 @@
 Use Case Name: AttachPhotographs
 
-Participating Actors： User (patient/care provider) and Sys admin, MediTrack
+Participating Actors： User (patient/care provider),Sys admin, MediTrack
 
 Goal: attach photographs as further viewable details to a record of patient
 
