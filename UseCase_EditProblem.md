@@ -26,5 +26,8 @@ Exceptions:
 4.1 MediTrack informs the user that title must be unique
 4.2 Returns to step 2
 
+Includes:
+UseCase_ViewProblems
+
 Related Artifacts:
 US 01.03.01
