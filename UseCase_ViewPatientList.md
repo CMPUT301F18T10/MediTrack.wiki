@@ -1,20 +1,22 @@
-Use Case Name: ViewPatientList
+Use Case Name: View list of assigned patients
 
-Participating Actors： User (care provider), MediTrack
+Use Case ID: 06.01
 
-Goal: view all of patients who are assigned by the user 
+Participating Actors：Caregiver, MediTrack
 
-Trigger: User clicks ‘ViewList’ button
+Goal: View a list of patients assigned to the current user
 
-Precondition: User signed in successfully
+Trigger: User chooses to view the list of patients
 
-Postcondition: List of patients is displayed
+Precondition: The user is logged in as caregiver 
+
+Postcondition: The list of patients is visible 
 
 Basic Flow:
-1. User clicks ‘ViewList’ button
-2. A list of patients is displayed
+1. User presses the sign in button 
+2. MediTrack displays a scrollable list of assigned patients
 
-Exceptions:   4 List is empty
-		4.1 System displays an error
+Includes:  
+[UC 01.01](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_LogIn)
 
 Related Artifacts: US 06.01.01
