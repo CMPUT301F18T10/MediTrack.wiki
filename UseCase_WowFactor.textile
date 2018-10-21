@@ -1,0 +1,22 @@
+Use Case Name: RecordsMapView
+
+Participating Actors： User (patient/care provider),MediTrack
+
+Goal: View records regarding its geo-locations on the map.
+
+Trigger: User clicks ‘VIEW IN MAP’ button
+
+Precondition: User had created records
+Postcondition: Records appears on the google map.
+Basic Flow:
+1.MediTrack prompts the user to view records.
+2.User clikcs the view button.
+3.MediTrack informs these records on an interactive map.
+
+Exceptions:
+...
+Constraints:
+All records must contains geo-locations.
+
+Related Artifacts:
+US Wow factor
