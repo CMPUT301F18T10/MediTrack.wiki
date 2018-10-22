@@ -1,4 +1,6 @@
-Use Case Name: AddBodyLocation
+Use Case Name: AddBodyLocation  
+
+Use Case ID: 11.01
 
 Participating Actors： User (patient), MediTrack
 
