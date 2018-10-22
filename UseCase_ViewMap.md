@@ -1,5 +1,7 @@
 Use Case Name: ViewMap
 
+Use Case ID: 10.01
+
 Participating Actors： User (patient/care provider), MediTrack
 
 Goal: to view all the Geo Locations for a patient on a map
