@@ -10,6 +10,9 @@
 
 ## Record Details
 [UseCase_AddRecord](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_AddRecord)
+
+[UseCase_ViewRecord](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_ViewRecord)
+
 ## User Profile
 [UseCase_UserRegistration](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_UserRegistration)
 
