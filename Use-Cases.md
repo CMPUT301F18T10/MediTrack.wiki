@@ -9,6 +9,7 @@
 [UseCase_DeleteProblem](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_DeleteProblem)
 
 ## Record Details
+[UseCase_AddRecord](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_AddRecord)
 ## User Profile
 [UseCase_UserRegistration](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_UserRegistration)
 
