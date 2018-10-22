@@ -32,11 +32,15 @@ Exceptions:
 4.1 MediTrack notify user that all information must be filled
 4.2 Returns to step 2
 
+Constraints:                                                                                             
+There should be at least two body location pictures.                                                           
+
 Related Artifacts:
 US 03.01.01
 US 03.01.02
 US 03.01.03
 US 11.01.01
+US 11.03.01
 
 
 
