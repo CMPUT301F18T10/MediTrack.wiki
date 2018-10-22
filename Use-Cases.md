@@ -44,6 +44,7 @@ No dedicated use case.  (Covered by other test cases.)
 [UseCase_AttachPhotographs](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_AttachPhotographs)
 
 ## Geolocation and Maps
+[UseCase_AddGeoLocations](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_AddGeoLocations)
 
 ## Body-locations
 
