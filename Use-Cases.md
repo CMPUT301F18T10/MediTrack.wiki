@@ -16,6 +16,8 @@
 
 [UseCase_EditContactInfo](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_EditContactInfo)
 
+[UseCase_ViewContactInfo](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_ViewContactInfo)
+
 ## Searching
 [UseCase_SearchProblem](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_SearchProblem)
 
