@@ -1,5 +1,7 @@
 Use Case Name: EditContactInfo
 
+Use Case ID: 03.01
+
 Participating Actors：Patient, MediTrack
 
 Goal: Edit the contact information (email address, phone number)
