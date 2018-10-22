@@ -24,4 +24,3 @@
 ## Photographs
 ## Geolocation and Maps
 ## Body-locations
-## "Wow" Factor
