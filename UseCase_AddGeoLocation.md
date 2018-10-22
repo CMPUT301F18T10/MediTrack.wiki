@@ -15,3 +15,5 @@ Basic Flow:
 3. User selects a point on the map to add as the Geo Location.
 4. The selected point is added as the Geo location for the record
 
+Constraints:                                                                                                            
+User can only attach one Geo Location for a record
