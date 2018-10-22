@@ -10,5 +10,5 @@ MediTrack is a software that will run on android phones and allow users to take 
 
 ## [Release Planning](https://github.com/CMPUT301F18T10/MediTrack/wiki/Release-Planning)
 
-## Glossary and Information Sources
+## [Glossary and Information Sources](https://github.com/CMPUT301F18T10/MediTrack/wiki/Glossary-and-Information-Sources)
 
