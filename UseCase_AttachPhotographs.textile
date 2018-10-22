@@ -1,5 +1,7 @@
 Use Case Name: AttachPhotographs
 
+Use Case ID: 09.01
+
 Participating Actors： User (patient/care provider),Sys admin, MediTrack
 
 Goal: attach photographs as further viewable details to a record of patient
