@@ -50,3 +50,6 @@ No dedicated use case.  (Covered by other test cases.)
 
 ## Body-locations
 [UseCase_AddBodyLocation](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_AddBodyLocation)
+
+## Wow Factor
+
