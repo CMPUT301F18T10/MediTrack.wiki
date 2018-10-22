@@ -1,5 +1,7 @@
 Use Case Name: RecordsMapView
 
+Use Case ID: 12.01
+
 Participating Actors： User (patient/care provider),MediTrack
 
 Goal: View records regarding its geo-locations on the map.
