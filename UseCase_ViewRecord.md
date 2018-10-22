@@ -29,6 +29,8 @@ Exceptions:
 7.1 MediTrack informs the user that there is no body location for the record                                                                                
 
 
-Related Artifacts:
-US 02.01.01
-US 02.10.01
+Related Artifacts:                                                               
+US 02.01.01                                                                                    
+US 02.10.01                                                                                
+US 10.02.01       
+US 11.04.01                                                                                
