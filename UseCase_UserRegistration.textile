@@ -12,7 +12,8 @@ Postcondition: User account exists in "database"
 
 Basic Flow:
 1. User chooses to sign up for an account
-2. MediTrack prompts user to enter userid, username, and contaction information (email and phone number).
+2. MediTrack prompts user to enter userid, username, contaction information (email and phone number) and at least two body      
+      location photos(front and back).
 3. User fills fields and submits for registration
 4. MediTrack adds the required account to its "database" and notify user for the success
 
@@ -35,6 +36,7 @@ Related Artifacts:
 US 03.01.01
 US 03.01.02
 US 03.01.03
+US 11.01.01
 
 
 
