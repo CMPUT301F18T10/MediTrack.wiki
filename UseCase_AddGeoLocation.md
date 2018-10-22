@@ -1,8 +1,10 @@
 Use Case Name: AddGeoLocation
 
-Participating Actors： User (patient), MediTrack
+Use Case ID: 10.01
 
-Goal: to add a Geo Location to a particular record
+Participating Actors: User (patient), MediTrack
+
+Goal: To add a Geo Location to a particular record
 
 Trigger: User clicks 'add GPS' button
 
