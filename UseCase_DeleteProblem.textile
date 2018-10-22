@@ -1,5 +1,7 @@
 Use Case Name: DeleteProblem
 
+Use Case ID: 01.03
+
 Participating Actors： Patient, MediTrack
 
 Goal: Delete an existing problem
