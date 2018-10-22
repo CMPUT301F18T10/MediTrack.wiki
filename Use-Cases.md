@@ -1,4 +1,5 @@
 ## Task Basics
+
 [UseCase_AddProblem](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_AddProblem)
 
 [UseCase_ViewProblems](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_ViewProblems)
@@ -9,6 +10,13 @@
 
 ## Record Details
 ## User Profile
+
+[UseCase_UserRegistration](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_UserRegistration)
+
+[UseCase_LogIn](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_LogIn)
+
+[UseCase_EditContactInfo](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_EditContactInfo)
+
 ## Searching
 ## Patient Assigned
 ## Care Provider
