@@ -9,5 +9,5 @@
 |Body location|A specific spot (x-y coordinates) on one of the body location pictures|  
 
 
-Citations  
+
 <sup>[1]</sup>Christensson, Per. "End User Definition." TechTerms. Sharpened Productions, 2006. Web. 22 October 2018. <https://techterms.com/definition/enduser>
