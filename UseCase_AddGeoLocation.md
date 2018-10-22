@@ -17,3 +17,6 @@ Basic Flow:
 
 Constraints:                                                                                                            
 User can only attach one Geo Location for a record
+
+Related Artifacts:                                                                                                 
+US 10.01.01
