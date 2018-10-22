@@ -1,5 +1,7 @@
 Use Case Name: AddProblem
 
+Use Case ID: 01.01
+
 Participating Actors： Patient, MediTrack
 
 Goal: Add a new problem
