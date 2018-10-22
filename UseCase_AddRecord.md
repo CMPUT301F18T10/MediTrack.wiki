@@ -1,5 +1,7 @@
 Use Case Name: AddRecord
 
+Use Case ID: 01.02
+
 Participating Actors： User (patient), MediTrack
 
 Goal: to add new record to a particular problem
