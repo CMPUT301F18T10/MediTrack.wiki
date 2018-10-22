@@ -8,8 +8,10 @@ Goal: View records regarding its geo-locations on the map.
 
 Trigger: User clicks ‘VIEW IN MAP’ button
 
-Precondition: User had created records
-Postcondition: Records appears on the google map.
+Precondition: User had created records  
+
+Postcondition: Records appears on the google map  
+
 Basic Flow:
 1.MediTrack prompts the user to view records.
 2.User clicks the view button.
