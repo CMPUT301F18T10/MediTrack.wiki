@@ -6,7 +6,7 @@ Care provider: one of the two user groups.  In essence, care providers are conce
 
 Problem: contains a title, a description, a date, and records.
 
-Record: at least contains a timestaop. Optinally, it also can hold geo-location, title, comment, photo, and body location.
+Record: minimally contains a timestimp. Optinally, it also can hold geo-location, title, comment, photo, and body location.
 
 Body location picture: each patient has to have at least two (front and back).  These pictures are used to specify body locations.
 
