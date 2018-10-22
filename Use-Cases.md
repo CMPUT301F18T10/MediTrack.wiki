@@ -48,8 +48,11 @@ No dedicated use case.  (Covered by other test cases.)
 
 [UseCase_ViewMap](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_ViewMap)
 
+[UseCase_WowFactor](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_WowFactor)
+
+
 ## Body-locations
 [UseCase_AddBodyLocation](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_AddBodyLocation)
 
-## Wow Factor
+
 
