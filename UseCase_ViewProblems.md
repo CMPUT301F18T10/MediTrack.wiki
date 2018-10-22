@@ -1,5 +1,7 @@
 Use Case Name: ViewProblems
 
+Use Case ID: 02.01
+
 Participating Actors： Patient, MediTrack
 
 Goal: View a list of their problems
