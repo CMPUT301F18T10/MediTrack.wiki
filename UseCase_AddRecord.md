@@ -1,6 +1,6 @@
 Use Case Name: AddRecord
 
-Participating Actors： User (patient),Sys admin, MediTrack
+Participating Actors： User (patient), MediTrack
 
 Goal: to add new record to a particular problem
 
