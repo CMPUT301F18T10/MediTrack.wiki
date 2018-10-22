@@ -6,5 +6,6 @@
 ## Care Provider
 ## Offline behavior
 ## Photographs
+## Geolocation and Maps
 ## Body-locations
 ## "Wow" Factor
