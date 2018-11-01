@@ -54,7 +54,7 @@ No dedicated use case.  (Covered by other test cases.)
 ## Body-locations
 [UseCase_AddBodyLocation](https://github.com/CMPUT301F18T10/MediTrack/wiki/UseCase_AddBodyLocation)
 
-##Use Case Name: AddProblem  
+Use Case Name: AddProblem  
 Use Case ID: 01.01  
 Participating Actors： Patient, MediTrack  
 Goal: Add a new problem  
