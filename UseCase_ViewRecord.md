@@ -1,5 +1,7 @@
 Use Case Name: ViewRecord
 
+Use Case ID: 02.01  
+
 Participating Actors： User(Patient/Care Provider), MediTrack
 
 Goal: View an existing record
