@@ -1,5 +1,7 @@
 Use Case Name: SearchProblem
 
+Use Case ID: 04.01  
+
 Participating Actors： User (patient/care provider), MediTrack
 
 Goal: use keywords to search related problems
