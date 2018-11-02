@@ -11,3 +11,6 @@ MediTrack is an android application which allow users to track skin issues and c
 
 ## [Glossary](https://github.com/CMPUT301F18T10/MediTrack/wiki/Glossary) and Information Sources
 
+## [UML](https://github.com/CMPUT301F18T10/MediTrack/wiki/UML)
+
+
