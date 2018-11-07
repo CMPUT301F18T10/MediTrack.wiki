@@ -1,6 +1,6 @@
 ## Welcome to the MediTrack wiki!
 
-MediTrack is an android application which allow users to track skin issues and create notes about medical issues they might have. With data stored on servers, this allows caregivers to observe the progress of an issue that their assigned patients would update. 
+MediTrack is an android application which allows users to track skin issues and create notes about medical issues they might have. With data stored on servers, this allows caregivers to observe the progress of an issue that their assigned patients would update. 
 
 ## Requirements Specification
 ## [Use Cases](https://github.com/CMPUT301F18T10/MediTrack/wiki/Use-Cases)
