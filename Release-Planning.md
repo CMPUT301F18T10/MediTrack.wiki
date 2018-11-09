@@ -12,7 +12,7 @@ Write runnable unit tests for your model classes. The code is required, and the 
   
   
 # Milestone 2 - Activity Bases -
-Release Date: Nov 11th, 2018.
+Release Date: Nov 14th, 2018.
 ### Description:
 Support user login/sign up, and viewing the exterior of the whole system. 
 ### Deliverables:  
@@ -25,16 +25,16 @@ Support user login/sign up, and viewing the exterior of the whole system.
 7. Design the 'offline' interface
 8. Accomplish the login system
 9. Create an online Database
-10. All use cases up until adding a Record. e.g able to add problems  
+10. Up until creating a problem. i.e login, contact info, patients list
+
 # Milestone 3 - Adding Record Activities - 
 Release Date: Nov 20th, 2018. 
 ### Description:
 Support user adding records/comments, searching problems by inputing keywords
 ### Deliverables:  
-1. Implement the process of adding problems/records/comments
-2. Implement the process of adding and deleting Photos
-3. Implement the process of Body cutout (handle different cases of body pictures which user uploads)
-4. Implement the Search system with specific keywords
+1. Implement the process of adding and editing problems/records/comments
+2. Only basic records information - Title and comment/description/timestamp. No Pictures, GPS, Body Location
+3. Implement the Search system with specific keywords for titles and comments
 * US 01.01.01, US 01.01.02, US 01.01.03, US 01.02.01, US 01.03.01, US 01.04.01, US 01.05.01, US 02.01.01, US 02.02.01, US 02.04.01, US 02.05.01, US 02.07.01, US 02.08.01, US 02.09.01, US 02.10.01, US 03.01.01, US 03.01.02, US 03.01.03, US 03.02.01, US 03.03.01, US 04.01.01, US 04.02.01, US 06.01.01, US 07.01.01, US 07.01.02, US 07.01.03, US 08.01.01, US 09.01.01, US 09.01.02, US 09.02.01, US 09.03.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01
 
 # Milestone 4 - Rest of Program -
@@ -42,7 +42,7 @@ Release Date: Dec 3rd, 2018.
 ### Description:
 Optimize and simplifies the system, support user adding records or searching with geolocation
 ### Deliverables:  
-1. Enhancement and detail handling of Geolocation (for Records activity and search activity)
-2. Create the Map View for geolocation
+1. Include Body Location and GPS in the search function
+2. Add Pictures, GPS, and Body Location to records
 3. Fixing bugs and test program with test cases
 * US 02.03.01, US 04.02.01, US 10.01.01, US 10.02.01, US 10.03.01, 
