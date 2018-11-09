@@ -39,5 +39,6 @@ Optimize and simplifies the system, support user adding records or searching wit
 ### Deliverables:  
 1. Include Body Location and GPS in the search function
 2. Add Pictures, GPS, and Body Location to records
-3. Fixing bugs and test program with test cases
+3. Fixing bugs and test program with intent test cases
+4. Create video
 * US 02.03.01, US 04.02.01, US 10.01.01, US 10.02.01, US 10.03.01, 
