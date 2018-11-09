@@ -19,7 +19,7 @@ Support user login/sign up, and viewing the exterior of the whole system.
 1. Design and create all interfaces  
 2. Join interfaces  
 3. Create elasticsearch database  
-4. Create controller classes: DataRepositorySingleton,ElasticSearchManager,ProblemManager,UserManager,ApplicationManager  
+4. Create controller classes: DataRepositorySingleton, ElasticSearchManager, ProblemManager, UserManager, ApplicationManager  
 
 # Milestone 3 - Adding Record Activities - 
 Release Date: Nov 20th, 2018. 
