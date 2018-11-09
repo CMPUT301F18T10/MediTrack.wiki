@@ -16,25 +16,20 @@ Release Date: Nov 14th, 2018.
 ### Description:
 Support user login/sign up, and viewing the exterior of the whole system. 
 ### Deliverables:  
-1. Design the 'Registration and login' interface
-2. Design the 'Profile' interface
-3. Design the 'Add problem' interface
-4. Design the 'Create record' interface
-5. Design the 'Search' interface
-6. Design the 'View Patients' interface
-7. Design the 'offline' interface
-8. Accomplish the login system
-9. Create an online Database
-10. Up until creating a problem. i.e login, contact info, patients list
+1. Design and create all interfaces  
+2. Join interfaces  
+3. Create elasticsearch database  
+4. Create controller classes: DataRepositorySingleton,ElasticSearchManager,ProblemManager,UserManager,ApplicationManager  
 
 # Milestone 3 - Adding Record Activities - 
 Release Date: Nov 20th, 2018. 
 ### Description:
 Support user adding records/comments, searching problems by inputing keywords
 ### Deliverables:  
-1. Implement the process of adding and editing problems/records/comments
-2. Only basic records information - Title and comment/description/timestamp. No Pictures, GPS, Body Location
-3. Implement the Search system with specific keywords for titles and comments
+1. Create activities  
+2. Activities are complete except for record details (Pictures, GPS, Body Locations)  
+3. Consequently search will not include GPS or Body Locations searching  
+  
 * US 01.01.01, US 01.01.02, US 01.01.03, US 01.02.01, US 01.03.01, US 01.04.01, US 01.05.01, US 02.01.01, US 02.02.01, US 02.04.01, US 02.05.01, US 02.07.01, US 02.08.01, US 02.09.01, US 02.10.01, US 03.01.01, US 03.01.02, US 03.01.03, US 03.02.01, US 03.03.01, US 04.01.01, US 04.02.01, US 06.01.01, US 07.01.01, US 07.01.02, US 07.01.03, US 08.01.01, US 09.01.01, US 09.01.02, US 09.02.01, US 09.03.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01
 
 # Milestone 4 - Rest of Program -
