@@ -1,4 +1,4 @@
-# Latest UML
+# Latest UML (v2)
 ![UML](https://github.com/CMPUT301F18T10/MediTrack/blob/master/doc/UML.png)
 
 # UML v1
