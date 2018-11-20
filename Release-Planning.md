@@ -26,9 +26,12 @@ Release Date: Nov 20th, 2018.
 ### Description:
 Support user adding records/comments, searching problems by inputing keywords
 ### Deliverables:  
-1. Create activities  
-2. Activities are complete except for record details (Pictures, GPS, Body Locations)  
-3. Consequently search will not include GPS or Body Locations searching  
+1. Create activities: Login, Profile, Patients List, Problems List, View Problem(Record List), Search, Add Record(Basic), View Record.  
+2. Activities are complete except for record details (Pictures, GPS, Body Locations) 
+    a. create record and view record will be missing GPS and Bodylocation and Picture  
+    b. search consequently also will not have those components  
+3. Finish manager(controller) classes.   
+4. Tests and exception handling for activities and manager classes.    
   
 * US 01.01.01, US 01.01.02, US 01.01.03, US 01.02.01, US 01.03.01, US 01.04.01, US 01.05.01, US 02.01.01, US 02.02.01, US 02.04.01, US 02.05.01, US 02.07.01, US 02.08.01, US 02.09.01, US 02.10.01, US 03.01.01, US 03.01.02, US 03.01.03, US 03.02.01, US 03.03.01, US 04.01.01, US 04.02.01, US 06.01.01, US 07.01.01, US 07.01.02, US 07.01.03, US 08.01.01, US 09.01.01, US 09.01.02, US 09.02.01, US 09.03.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01
 
@@ -37,8 +40,9 @@ Release Date: Dec 3rd, 2018.
 ### Description:
 Optimize and simplifies the system, support user adding records or searching with geolocation
 ### Deliverables:  
-1. Include Body Location and GPS in the search function
-2. Add Pictures, GPS, and Body Location to records
-3. Fixing bugs and test program with intent test cases
-4. Create video
+1. Include Body Location and GPS in the search function  
+2. Add Pictures, GPS, and Body Location to records  
+3. Tests for remaining activities and intent testing  
+4. Fixing bugs  
+5. Create video  
 * US 02.03.01, US 04.02.01, US 10.01.01, US 10.02.01, US 10.03.01, 
