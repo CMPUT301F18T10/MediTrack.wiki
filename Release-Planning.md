@@ -24,7 +24,7 @@ Support user login/sign up, and viewing the exterior of the whole system.
 # Milestone 3 - Adding Record Activities -  
 Release Date: Nov 20th, 2018.  
 ### Description:  
-Support user adding records/comments, searching problems by inputing keywords  
+Support all uses up to adding basic records/comments, searching problems by inputing keywords  
 ### Deliverables:   
 1. Create activities: Login, Profile, Patients List, Problems List, View Problem(Record List), Search, Add Record(Basic), View Record.  
 2. Activities are complete except for record details (Pictures, GPS, Body Locations)  
@@ -38,7 +38,7 @@ Support user adding records/comments, searching problems by inputing keywords
 # Milestone 4 - Rest of Program -
 Release Date: Dec 3rd, 2018.
 ### Description:
-Optimize and simplifies the system, support user adding records or searching with geolocation
+Optimize and simplifies the system, support additional record info of photo, GPS, body location, intent testing.
 ### Deliverables:  
 1. Include Body Location and GPS in the search function  
 2. Add Pictures, GPS, and Body Location to records  
