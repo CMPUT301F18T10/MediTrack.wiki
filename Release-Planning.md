@@ -21,13 +21,13 @@ Support user login/sign up, and viewing the exterior of the whole system.
 3. Create elasticsearch database  
 4. Create controller classes: DataRepositorySingleton, ElasticSearchManager, ProblemManager, UserManager, ApplicationManager  
 
-# Milestone 3 - Adding Record Activities - 
-Release Date: Nov 20th, 2018. 
-### Description:
-Support user adding records/comments, searching problems by inputing keywords
-### Deliverables:  
+# Milestone 3 - Adding Record Activities -  
+Release Date: Nov 20th, 2018.  
+### Description:  
+Support user adding records/comments, searching problems by inputing keywords  
+### Deliverables:   
 1. Create activities: Login, Profile, Patients List, Problems List, View Problem(Record List), Search, Add Record(Basic), View Record.  
-2. Activities are complete except for record details (Pictures, GPS, Body Locations) 
+2. Activities are complete except for record details (Pictures, GPS, Body Locations)  
     a. create record and view record will be missing GPS and Bodylocation and Picture  
     b. search consequently also will not have those components  
 3. Finish manager(controller) classes.   
