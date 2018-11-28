@@ -39,9 +39,15 @@ Release Date: Dec 3rd, 2018.
 ### Description:
 Optimize the system, supports Search and additional record info of Photo, GPS, Body Location, includes intent testing.
 ### Deliverables:  
-1. Include Body Location and GPS in the search function  
-2. Add Pictures, GPS, and Body Location to records  
-3. Tests for remaining activities and intent testing  
-4. Fixing bugs  
-5. Create video  
+1. Nov 29th: 
+   a. Fix problems from part 4 for working app without errors and crashes
+   b. address feedback from part 4
+2. Dec 1st: 
+   a. complete create record and search functions
+   b. integrate and test create record and search
+   c. complete relevant testing
+3. Dec 2nd:  
+   a. finalize app to be functional without crashes  
+   b. complete video  
+   c. complete presentation outline  
 * US 02.03.01, US 04.02.01, US 10.01.01, US 10.02.01, US 10.03.01, 
