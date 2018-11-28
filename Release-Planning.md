@@ -37,7 +37,7 @@ Support all uses up to adding basic records/comments.
 # Milestone 4 - Rest of Program -
 Release Date: Dec 3rd, 2018.
 ### Description:
-Optimize the system, supports Search and additional record info of Photo, GPS, Body Location, includes intent testing.
+Optimize the system, supports Search and creating record with basic information
 ### Deliverables:  
 1. Nov 29th: 
    a. Fix problems from part 4 for working app without errors and crashes
