@@ -43,7 +43,7 @@ Optimize the system, supports Search and creating record with basic information
    a. Fix problems from part 4 for working app without errors and crashes
    b. address feedback from part 4
 2. Dec 1st: 
-   a. complete create record and search functions
+   a. complete create record with photos and search functions
    b. integrate and test create record and search
    c. complete relevant testing
 3. Dec 2nd:  
