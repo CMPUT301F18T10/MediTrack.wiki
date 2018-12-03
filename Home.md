@@ -18,4 +18,4 @@ MediTrack is an android application which allows users to track skin issues and 
 ## [Javadoc](https://cmput301f18t10.github.io/MediTrack/)
 
 ## [License](https://github.com/CMPUT301F18T10/MediTrack/wiki/License)
-
+## [Reuse Statement](https://github.com/CMPUT301F18T10/MediTrack/wiki/Reuse-Statement)
