@@ -32,22 +32,37 @@ Support all uses up to adding basic records/comments.
 3. Finish manager(controller) classes.   
 4. Tests and exception handling for activities and manager classes.    
   
-* US 01.01.01, US 01.01.02, US 01.01.03, US 01.02.01, US 01.03.01, US 01.04.01, US 01.05.01, US 02.01.01, US 02.02.01, US 02.04.01, US 02.05.01, US 02.07.01, US 02.08.01, US 02.09.01, US 02.10.01, US 03.01.01, US 03.01.02, US 03.01.03, US 03.02.01, US 03.03.01, US 04.01.01, US 04.02.01, US 06.01.01, US 07.01.01, US 07.01.02, US 07.01.03, US 08.01.01, US 09.01.01, US 09.01.02, US 09.02.01, US 09.03.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01
+* US 01.01.01, US 01.01.02, US 01.01.03, US 01.02.01, US 01.03.01, US 01.04.01, US 01.05.01, US 02.01.01, US 02.02.01, US 02.04.01, US 02.05.01, US 02.07.01, US 02.08.01, US 02.09.01, US 02.10.01, US 03.01.01, US 03.01.02, US 03.01.03, US 03.02.01, US 03.03.01,  US 06.01.01, US 07.01.01, US 07.01.02, US 07.01.03, US 08.01.01, US 09.01.01, US 09.01.02, US 09.02.01, US 09.03.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01
 
-# Milestone 4 - Rest of Program -
+# Milestone 4 - Fixing bugs and implementing Search -
 Release Date: Dec 3rd, 2018.
 ### Description:
-Optimize the system, supports Search and creating record with basic information
+Optimize the system, supports Search and creating record with basic information and photos
 ### Deliverables:  
-1. Nov 29th: 
-   a. Fix problems from part 4 for working app without errors and crashes
-   b. address feedback from part 4
-2. Dec 1st: 
-   a. complete create record with photos and search functions
-   b. integrate and test create record and search
-   c. complete relevant testing
-3. Dec 2nd:  
-   a. finalize app to be functional without crashes  
-   b. complete video  
-   c. complete presentation outline  
-* US 02.03.01, US 04.02.01, US 10.01.01, US 10.02.01, US 10.03.01, 
+1. Nov 29th:                                                        
+   a. Fix problems from part 4 for working app without errors and crashes                                     
+   b. Address feedback from part 4
+2. Dec 1st:                                                                                                
+   a. Complete create record with photos and search functions                                                     
+   b. Complete documentation
+   c. Integrate and test create record and search
+   d. Complete relevant testing
+3. Dec 2nd:                                                                                  
+   a. Finalize app to be functional without crashes  
+   b. Complete video  
+   c. Complete presentation outline  
+* US US 04.01.01, US 04.02.01, US 10.01.01, US 10.02.01, US 10.03.01,
+# Future Release -  -
+Release Date: Dec 31st, 2018.
+### Description:
+Adding Geo-Location and Body Location to records 
+### Deliverables:  
+1. Dec 10th:                                                                        
+   a. Add body location to the record
+2. Dec 20th:                                                                            
+   a. Add Geo-location to the record                                                 
+   b. Create visually scannable code during registration.  
+3. Dec 31st:  
+   a. Finalize app to be functional without crashes  
+   b. Complete relevant testing
+* US US  02.03.01, US 02.04.01, 04.02.01, US 04.03.01, US 10.01.01, US 10.02.01, US 10.03.01, US 03.06.01 
