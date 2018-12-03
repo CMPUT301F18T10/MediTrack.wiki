@@ -148,8 +148,8 @@
 |Precondition|<p align ="left">1.The user knows their username<br> 2.User isn't already logged into the application|
 |Postcondition|<p align ="left">The user is now logged into the application|
 |Basic Flow|<p align ="left">1. User launches the application<br> 2. User enters the username in the first dialog box <br> 3. User does not need a password.<br> 4. If the user is a caregiver, they select the caregiver radio button.<br> 5.The user selects sign in.<br>|
-|Alternate Flow|<p align ="left">1. User launches the application in a new device<br> 2. User enters the username in the first dialog box <br> 3. User enters a security code generated during registration.<br> 4. If the user is a caregiver, they select the caregiver radio button.<br> 5.The user selects sign in.<br>|
 |Exceptions|<p align ="left">5. The user name is invalid<br> 5.1 MediTrack informs the username is not registered.<br> 5.2 Returns to step 2 <br> |
+|Alternate Flow|<p align ="left">1. User launches the application in a new device<br> 2. User enters the username in the first dialog box <br> 3. User scans a security code generated during registration.<br> 4. If the user is a caregiver, they select the caregiver radio button.<br> 5.The user selects sign in.<br>|
 |Related Artifacts|<p align ="left">US 03.04.01<br>US 03.05.01<br>US 03.07.01|
 </p>
 
@@ -235,8 +235,9 @@
 |Postcondition|<p align ="left">The patient is now added to the list of assigned patients for the caregiver.|
 |Basic Flow|<p align ="left">1. User chooses to add a patient by selecting the "+" floating button on the list of patients screen<br> 2.User is prompted by MediTrack to enter the username of the patient. <br> 3. User enters the username<br> 4. MediTrack adds the new patient and informs the user of success|
 |Exceptions|<p align ="left">3. No such username exists in the database<br> 3.1 MediTrack informs the user that no such patient exists.<br> 3.2 Returns to step 1 <br> 3. The patient username already exists in the caregivers assigned patients list. <br> 3.1 MediTrack informs the user that the patient already exists<br> 3.2 Returns to step 1|
+|Alternate Flow|<p align ="left">1. User chooses to add a patient by selecting the "+" floating button on the list of patients screen<br> 2.User is prompted by MediTrack to scan the code. <br> 3. User scans the code shared by the patient.<br> 4. MediTrack adds the new patient and informs the user of success|
 |Include|<p align ="left"> UC 01.01|
-|Related Artifacts|<p align ="left">US 07.01.01|
+|Related Artifacts|<p align ="left">US 07.01.01<br>03.06.01|
 </p>
 
 **Use Case ID:07.02**
