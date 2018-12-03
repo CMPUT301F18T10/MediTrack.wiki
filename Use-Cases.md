@@ -148,7 +148,9 @@
 |Precondition|<p align ="left">1.The user knows their username<br> 2.User isn't already logged into the application|
 |Postcondition|<p align ="left">The user is now logged into the application|
 |Basic Flow|<p align ="left">1. User launches the application<br> 2. User enters the username in the first dialog box <br> 3. User does not need a password.<br> 4. If the user is a caregiver, they select the caregiver radio button.<br> 5.The user selects sign in.<br>|
+|Alternate Flow|<p align ="left">1. User launches the application in a new device<br> 2. User enters the username in the first dialog box <br> 3. User enters a security code generated during registration.<br> 4. If the user is a caregiver, they select the caregiver radio button.<br> 5.The user selects sign in.<br>|
 |Exceptions|<p align ="left">5. The user name is invalid<br> 5.1 MediTrack informs the username is not registered.<br> 5.2 Returns to step 2 <br> |
+|Related Artifacts|<p align ="left">US 03.04.01<br>US 03.05.01<br>US 03.07.01|
 </p>
 
 **Use Case ID:03.01**
@@ -171,7 +173,7 @@
 
 | Item          | Description   |
 | ------------- |:-------------:|
-| Use Case Name |<p align ="left"> iewContactInfo|
+| Use Case Name |<p align ="left"> ViewContactInfo|
 | Use Case ID     |<p align ="left"> 03.03    |
 | Participating Actors |<p align ="left"> User, MediTrack  |
 |Goal|<p align ="left">View contact information|
