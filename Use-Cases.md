@@ -130,10 +130,10 @@
 |Trigger|<p align ="left">User chooses to sign up for a new account|
 |Precondition|<p align ="left"> User account does not exist in “database”
 |Postcondition|<p align ="left">User account exists in “database”|
-|Basic Flow|<p align ="left">1. User chooses to sign up for an account<br> 2.MediTrack prompts user to enter userid, username, contaction information (email and phone number) and at least two body location photos(front and back).<br> 3. User fills fields and submits for registration<br> 4.MediTrack adds the required account to its “database” and notify user for the success|
+|Basic Flow|<p align ="left">1. User chooses to sign up for an account<br> 2.MediTrack prompts user to enter userid, username, contaction information (email and phone number) and at least two body location photos(front and back).<br> 3. User fills fields and submits for registration<br>4. The body location images are stored locally in the device and in the database.<br>5.MediTrack adds the required account to its “database” and notify user for the success|
 |Exceptions|<p align ="left">4. Submitted userid is less than 8 characters<br> 4.1 MediTrack clears the userid field and notify user that the userid needs to be at least 8 characters.<br> 4.2 Returns to step 2<br> 4. Submitted userid is not unique<br> 4.1 MediTrack clears the userid field and notify user that the userid is not unique<br> 4.2 Returns to step 2 <br> 4.One of the fields prompted by MediTrack is not filled<br> 4.1MediTrack notify user that all information must be filled<br> 4.2 Returns to step 2|
 |Constraints|<p align ="left">There should be at least two body location pictures.|
-|Related Artifacts|<p align ="left">US 03.01.01<br>US 03.01.02<br>US 03.01.03<br>US 11.01.01<br>US 11.03.01|
+|Related Artifacts|<p align ="left">US 03.01.01<br>US 03.01.02<br>US 03.01.03<br>US 11.01.01<br>US 11.03.01<br>US 11.09.01|
 </p>
 
 **Use Case ID:08.01**
@@ -157,16 +157,16 @@
 
 | Item          | Description   |
 | ------------- |:-------------:|
-| Use Case Name |<p align ="left"> EditContactInfo|
+| Use Case Name |<p align ="left"> EditPatientInfo|
 | Use Case ID     |<p align ="left"> 03.01      |
 | Participating Actors |<p align ="left"> Patient, MediTrack  |
 |Goal|<p align ="left">Edit the contact information (email address, phone number)|
 |Trigger|<p align ="left">User clicks the ‘Edit’ button in the profile page|
 |Precondition|<p align ="left">User signed in successfully|
 |Postcondition|<p align ="left">The contact information is updated|
-|Basic Flow|<p align ="left">1. MediTrack displays the profile<br> 2. User clicks the ‘Edit’ Button. <br> 3. MediTrack prompts user to edit its email address, and phone number.<br> 4. User fills in the email address, and phone number in the correct format.<br> 5.User clicks ‘Finish’ button.<br> 6.MediTrack updates the contact information.|
+|Basic Flow|<p align ="left">1. MediTrack displays the profile<br> 2. User clicks the ‘Edit’ Button. <br> 3. MediTrack prompts user to edit its email address, and phone number or add or delete body location photos.<br> 4. User fills in the email address, and phone number in the correct format.<br>5. User adds new body location images or deletes one or more of the existing body location images <br>6.User clicks ‘Finish’ button.<br> 6.MediTrack updates the contact information.|
 |Exceptions|<p align ="left">5. Not all required fields are filled<br> 5.1  MediTrack displays an error.<br> 5.2 System returns to step 3|
-|Related Artifacts|<p align ="left">US 02.02.01<br>US 03.02.01|
+|Related Artifacts|<p align ="left">US 02.02.01<br>US 03.02.01<br>US 11.06.01<br>US 11.07.01|
 </p>
 
 **Use Case ID: 03.03**
