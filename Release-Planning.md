@@ -54,6 +54,7 @@ Optimize the system, supports Search and creating record with basic information 
 * US 03.01.02, US 01.03.01, US 04.01.01, US 04.02.01, US 09.01.01, US 09.01.02, US 09.02.01, US 09.03.01, US 10.01.01, US 10.02.01, US 10.03.01,
 4. Dec 3rd:
    a. Uploading Reuse Statement
+
    b. Creating License
 
 # Future Release -  -
