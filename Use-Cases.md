@@ -237,7 +237,7 @@
 |Exceptions|<p align ="left">3. No such username exists in the database<br> 3.1 MediTrack informs the user that no such patient exists.<br> 3.2 Returns to step 1 <br> 3. The patient username already exists in the caregivers assigned patients list. <br> 3.1 MediTrack informs the user that the patient already exists<br> 3.2 Returns to step 1|
 |Alternate Flow|<p align ="left">1. User chooses to add a patient by selecting the "+" floating button on the list of patients screen<br> 2.User is prompted by MediTrack to scan the code. <br> 3. User scans the code shared by the patient.<br> 4. MediTrack adds the new patient and informs the user of success|
 |Include|<p align ="left"> UC 01.01|
-|Related Artifacts|<p align ="left">US 07.01.01<br>03.06.01|
+|Related Artifacts|<p align ="left">US 07.01.01<br>US 03.06.01|
 </p>
 
 **Use Case ID:07.02**
@@ -357,8 +357,8 @@ No dedicated use case.  (Covered by other test cases.)
 |Trigger|<p align ="left">User clicks 'add Body Location' button|
 |Precondition|<p align ="left"> User has a record in the list of records to add a Body location to|
 |Postcondition|<p align ="left"> The Body Location is added to the selected record|
-|Basic Flow|<p align ="left">1. User chooses to add a body location to a record.<br> 2. User clicks the 'add Body Location' button <br> 3.User selects a point on the body-location photo to add as the body Location.<br> 4. User labels the selected point as a particular part of the body.<br> 5.The selected point is saved as the labelled part and is added as the body location for the record|
-|Related Artifacts|<p align ="left">US 11.02.01|
+|Basic Flow|<p align ="left">1. User chooses to add a body location to a record.<br> 2. User clicks the 'add Body Location' button <br> 3.User selects a point on the body-location photo to add as the body Location or selects a body location from the existing body locations.<br> 4. If User selects a new point, user labels the selected point as a particular part of the body.<br> 5.The selected point is saved as the labelled part and is added as the body location for the record|
+|Related Artifacts|<p align ="left">US 11.02.01<br>US 11.05.01<br>US 11.08.01|
 
 
 
