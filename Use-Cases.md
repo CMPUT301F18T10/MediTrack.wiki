@@ -145,10 +145,10 @@
 | Participating Actors |<p align ="left"> Patient/Caregiver, MediTrack |
 |Goal|<p align ="left">Log into the application|
 |Trigger|<p align ="left">User chooses to log in|
-|Precondition|<p align ="left">1.The user knows their username and password<br> 2.User isn't already logged into the application|
+|Precondition|<p align ="left">1.The user knows their username<br> 2.User isn't already logged into the application|
 |Postcondition|<p align ="left">The user is now logged into the application|
-|Basic Flow|<p align ="left">1. User launches the application<br> 2. User enters the username in the first dialog box <br> 3. User enters the password in the second dialog box.<br> 4. If the user is a caregiver, they select the caregiver radio button.<br> 5.The user selects sign in.<br>|
-|Exceptions|<p align ="left">5. The user name is invalid<br> 5.1 MediTrack informs the user one or more log in information entered in invalid.<br> 5.2 Returns to step 2 <br> 5.he password is invalid<br> 5.1 MediTrack informs the user one or more log in information entered in invalid<br> 5.2 Returns to step 2|
+|Basic Flow|<p align ="left">1. User launches the application<br> 2. User enters the username in the first dialog box <br> 3. User does not need a password.<br> 4. If the user is a caregiver, they select the caregiver radio button.<br> 5.The user selects sign in.<br>|
+|Exceptions|<p align ="left">5. The user name is invalid<br> 5.1 MediTrack informs the username is not registered.<br> 5.2 Returns to step 2 <br> |
 </p>
 
 **Use Case ID:03.01**
